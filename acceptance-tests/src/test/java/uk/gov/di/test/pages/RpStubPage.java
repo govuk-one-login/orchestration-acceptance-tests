@@ -32,6 +32,7 @@ public class RpStubPage extends BasePage {
         driver.findElement(By.linkText("Change Relying Party")).click();
         waitForThisText("Select a Relying Party");
         Select select = new Select(driver.findElement(By.id("relying-party")));
+        select.selectByVisibleText(relyingPartyName);
         findAndClickButtonByText("Submit");
     }
 }
