@@ -20,6 +20,11 @@ public class CommonStepDef extends BasePage {
         findAndClickContinue();
     }
 
+    @When("the user clicks the {string} radio button")
+    public void theUserClicksTheRadioButton(String radioButton) {
+        findAndClickRadioButtonByValue(radioButton);
+    }
+
     @Then("the user is returned to the service")
     @Then("the user is successfully reauthenticated and returned to the service")
     public void theUserIsReturnedToTheService() {
