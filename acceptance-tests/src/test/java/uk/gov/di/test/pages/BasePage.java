@@ -113,6 +113,13 @@ public class BasePage {
         button.click();
     }
 
+    protected void findAndClickRadioButtonByValue(String inputValue) {
+        waitForReadyStateComplete();
+        WebElement button =
+                driver.findElement(By.xpath("//input[@type='radio'][@value='" + inputValue + "']"));
+        button.click();
+    }
+
     public void waitForThisText(String expectedText) {
         new WebDriverWait(driver, DEFAULT_PAGE_LOAD_WAIT_TIME)
                 .until(
