@@ -51,7 +51,7 @@ Feature: RP Integration Config - ClientName
   # scenario-4-acceptance-test: private_key_jwt, JWKS public key source, JarValidationRequired, PKCEEnforced
   Scenario: User can sign in with scenario-4 client (private_key_jwt, JWKS key source, JAR required, PKCE enforced)
     Given the user comes from the stub relying party with client name "scenario-4-acceptance-test"
-    And the user comes from the stub relying party with options: "2fa-off,claims-core-identity,claims-passport,claims-address"
+    And the user comes from the stub relying party with options: "claims-core-identity,claims-passport,claims-address"
     Then the user is taken to the "Create your GOV.UK One Login or sign in" page
     When the user selects sign in
     Then the user is taken to the "Enter your email" page
