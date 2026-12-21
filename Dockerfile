@@ -1,4 +1,4 @@
-FROM selenium/standalone-chrome:125.0-20240517
+FROM selenium/standalone-chrome:159.0-chromedriver-159.0-20261212
 
 ENV JAVA_TOOL_OPTIONS="-XX:-UseBASE64Intrinsics"
 
